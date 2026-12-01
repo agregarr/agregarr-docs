@@ -88,7 +88,7 @@ services:
     restart: unless-stopped
 
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     container_name: maintainerr
     ports:
       - 6246:6246
